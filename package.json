@@ -69,7 +69,7 @@
     "@fastify/under-pressure": "^9.0.3",
     "@fastify/websocket": "^11.0.2",
     "@googlemaps/google-maps-services-js": "^3.4.0",
-    "@gquittet/graceful-server": "^5.2.10",
+    "@gquittet/graceful-server": "^6.0.0",
     "@prisma/client": "^6.3.1",
     "amqplib": "^0.10.5",
     "axios": "^1.7.9",
